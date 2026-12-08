@@ -9,10 +9,6 @@ a. If you have a computer, and your phone is running iOS 17.0 - iOS iOS 18.0.1, 
 4. You can factory reset to potentially unblacklist yourself. However, this does not always work and it is tedious (you need to backup your data BUT DO NOT MAKE A NORMAL BACKUP).
 > To factory reset: https://support.apple.com/en-gb/108931
 
-- SideStore tutorial: https://rentry.co/delta-sidestore
-- Impactor tutorial: https://rentry.co/delta-impactor
-- Sideloadly tutorial: https://rentry.co/delta-sideloadly
-
 You can't just use another executor on iOS as
 - A: there are no other iOS executors
 - B: to get them you'd also need Ksign/Esign/Feather
