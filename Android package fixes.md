@@ -26,5 +26,119 @@
 - 1/4/5: Have you tried clearing the cache/data for your package installer?
 - 1/4/5: Have you tried using a different package installer (you could use MT manager instead of the one in your browser to get more information on errors)?
 
-If those don't work, you'll need to use ADB, as it can give more info on what the true problem is: https://rentry.co/delta-package#instructions-no-pc 
+If those don't work, you'll need to use ADB, as it can give more info on what the true problem is.
 (The uninstall command provided is just an example; there are other commands with ADB, like installing APKs that could help fix it).
+
+## Instructions (NO PC)
+
+1. **Enable Developer Mode**
+   * Settings → About Phone → tap **Build Number** 7 times
+2. **Enable USB Debugging**
+   * Developer Options → **USB Debugging → ON**
+3. **Install Termux**
+   * Go to [F-Droid](https://f-droid.org) and click Download F-Droid. Install the APK.
+   * Go back to F-Droid and scroll down to Find Apps.
+   * Search for **Termux (Terminal emulator with packages)**, scroll down until you see that exact result, and install it.
+4. **Prepare Termux**
+   * Open Termux
+   *   Update packages:
+
+       ```
+       pkg upgrade
+       ```
+   *   Install ADB tools:
+
+       ```
+       pkg install android-tools
+       ```
+5. **Enable Wireless Debugging**
+   * Developer Options → **Wireless Debugging → ON + Allow the connection**
+   * Tap **Pair device with pairing code**
+   * You need to make sure Termux or Settings is in split view or in a floating window for the next step.
+6. **Pair Termux/ADB with Your Device**
+   *   In Termux, run:
+
+       ```
+       adb pair IP:PAIRING_PORT
+       ```
+
+       * Enter the pairing code shown on the phone
+   *   Connect to the main port:
+
+       ```
+       adb connect IP:MAIN_PORT
+       ```
+7.  **Uninstall the Conflicting App**
+
+    ```
+    adb uninstall com.roblox.client
+    ```
+
+
+> Try running `adb shell pm uninstall --user 0 com.roblox.client` instead if the error still appears.
+
+> Run `adb shell pm list users` to see all the profiles on your phone, in case you have others you do not know about. Change 0 to the profile number, and the command for each profile.
+
+> Other commands: <br />
+> `adb shell cmd package uninstall --user 0 com.roblox.client` AND `adb shell cmd package clear com.roblox.client` <br />
+> `adb shell pm install-existing com.roblox.client` AND `adb uninstall com.roblox.client` <br />
+
+## Instructions (With PC)
+
+If you do not want to use Termux, you can run the `adb` commands on a computer instead.
+
+1. **Download ADB (Platform Tools)**
+
+   * Go to [https://developer.android.com/tools/releases/platform-tools](https://developer.android.com/tools/releases/platform-tools)
+   * Download and extract it
+
+2. **Enable Developer Mode**
+
+   * Settings → About Phone → tap **Build Number** 7 times
+
+3. **Enable USB Debugging**
+
+   * Developer Options → **USB Debugging → ON**
+
+4. **Connect Your Phone**
+
+   * Plug your phone into your computer using a USB cable
+   * Allow the **USB debugging prompt**
+
+5. **Open a Terminal in Platform Tools**
+
+   * Open Command Prompt / PowerShell / Terminal inside the extracted folder
+> For the following commands on MacOS/Linux, you will need to add ./ before adb.
+
+6. **Check Connection**
+
+   ```
+   adb devices
+   ```
+
+   * Accept the prompt on your phone if it appears
+
+7. **Uninstall the Conflicting App**
+
+   ```
+   adb uninstall com.roblox.client
+   ```
+
+   If that does not work:
+
+   ```
+   adb shell pm uninstall --user 0 com.roblox.client
+   ```
+
+8. **(Optional) Check Other Users**
+
+   ```
+   adb shell pm list users
+   ```
+
+   * Replace `0` with the correct user ID if needed
+
+> Other commands: <br />
+> `adb shell cmd package uninstall --user 0 com.roblox.client` AND `adb shell cmd package clear com.roblox.client` <br />
+> `adb shell pm install-existing com.roblox.client` AND `adb uninstall com.roblox.client` <br />
+
