@@ -260,6 +260,14 @@ a bit mature...
 (bro was mod for like 2 weeks)
 <br>
 
+
+hhhhh synx be using my method without bogie knowing the inspiration aaaa
+
+<img width="343" height="166" alt="image" src="https://github.com/user-attachments/assets/564d414f-4530-406a-a4d4-4205c5ea8ab0" />
+
+<img width="893" height="494" alt="image" src="https://github.com/user-attachments/assets/72a5eac9-be57-4585-9623-5cc0e96c947d" />
+(it said 1000 but he updated the IPA)
+
 ## Banned and a moderator's comments
 I have been banned twice more from the Delta Community server, apart from my ban in September 2025 (before I even ever become a Support) for unrelated reasons. Both happened recently, and one from mlemix.
 
