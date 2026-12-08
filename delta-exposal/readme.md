@@ -334,6 +334,28 @@ Mlemix (on his alt pibbster) also gave this very vague response to one of the pe
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b3d2465d-64b6-4850-8bf9-8df0c6eb2faf" />
 
+# 8. kawaii stuff
+[Kawaii](https://lua.paramore.su/) is a paid Android executor that is superior to Delta in most ways. 
+
+<img width="400" alt="13286" src="https://github.com/user-attachments/assets/625c1bac-6b31-40a0-a8d1-d3814103f3e0" />
+<img width="400" alt="13288" src="https://github.com/user-attachments/assets/db7da25a-8e76-45fd-a8e1-fe16e0c2eae8" />
+
+voxlis (owner of voxlis.net, popular) giving a fair point that there was no concrete proof and that even if it was delta, it kinda made sense:
+
+<img width="400" alt="13290" src="https://github.com/user-attachments/assets/c0f50161-a006-4e01-8782-cd93cb395c79" />
+
+this is probably the cause (#delta-c was a cracked version of delta without the keysystem):
+
+<img width="400" alt="13292" src="https://github.com/user-attachments/assets/5583dbd1-da5f-437a-bb28-599319fe44f7" />
+
+kaede purging the channel after the announcement and bogie (delta admin) saying they didn't report:
+
+<img width="400" alt="13294" src="https://github.com/user-attachments/assets/2d633537-6946-4228-b406-471c46b550c5" />
+<img width="400" alt="13296" src="https://github.com/user-attachments/assets/85d120d5-e826-487b-8c88-d5e49f275e7c" />
+
+Although #delta-c was temporarily deleted for a week, it was reinstated 15th November.
+
+Also, mlemix got Luarmor to stop Kawaii executing Luarmor scripts. Check the server.
 
 ## 8. Other Stuff and Shit
 1. Ylem has never bothered adding an attachment limit, so #media often has a MrBeast scam promotion sent by hacked accounts. Although the mods quickly remove it, it's still a bit concerning.
@@ -348,7 +370,7 @@ Mlemix (on his alt pibbster) also gave this very vague response to one of the pe
 
 6. The #suggestions channel is useless. All the channels but #general, #media, #support-forums should get deleted as they are just filled with Akinator spam.
 
-7. Mlemix has called Potassium "skidded" and "detected" in #support-chat (ironic?). Bogie and lxnny (desiderium) are also in the Kawaii server; [Kawaii](https://lua.paramore.su/) is a paid Android executor that is superior to Delta in most ways. Hmmm, interesting (they aren't really in any other exploit server).
+7. Mlemix has called Potassium "skidded" and "detected" in #support-chat (ironic?).
 
 ## nyxolz's summarisation
 - delta is dead (chat is drier by the day)
