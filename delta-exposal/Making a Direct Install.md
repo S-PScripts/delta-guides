@@ -5,7 +5,7 @@
 
 **1. Sign and Download the Delta IPA**
 
-* Read my IPASignX tutorial.
+* Read my [IPASignX tutorial](https://rentry.co/delta-ipasignx).
 * **Important:** Instead of clicking **Install Now**, choose **Download IPA**.
 
 **2. Host the IPA**
