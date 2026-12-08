@@ -14,6 +14,7 @@
   * [Impactor Tutorial (IPA)](Impactor%20Tutorial%20(IPA).md)
   * [Muacert Tutorial](Muacert%20Tutorial.md)
   * [PC Exploiting](PC%20exploiting.md)
+  * [Making A Direct Install](Making%20A%20Direct%20Install%20.md)
 
 * **Updates & Keysystem**
   * [How to Update Delta (Android)](How%20to%20update%20Delta%20(Android).md)
