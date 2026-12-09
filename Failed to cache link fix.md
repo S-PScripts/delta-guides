@@ -1,5 +1,6 @@
 # Failed to cache link
-Install a VPN from the App/Play Store, such as Proton VPN or 1.1.1.1/Cloudflare WARP
+If you are getting this error, install a VPN from the App/Play Store, such as Proton VPN or 1.1.1.1/Cloudflare WARP. Open it, enable it, join a Roblox game and try getting the link again.
+
 If that does not work, you may need to clear your cache:
 
 ## For ColorOS:
@@ -15,3 +16,5 @@ If that does not work, you may need to clear your cache:
 4. Press Clear cache
 
 Other skins of Android may differ slightly.
+
+If it still does not work, delete Delta, reinstall it, and try all the instructions again.
