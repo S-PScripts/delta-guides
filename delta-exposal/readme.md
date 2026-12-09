@@ -292,7 +292,7 @@ And here's some comments from a mod:
 <img width="376" height="274" alt="image" src="https://github.com/user-attachments/assets/a01761cf-8b4d-4a54-8b40-3c0a053dab4e" />
 <br>
 
-Nyxolz also got banned, as well as one of my alts, by Phxyzn:
+Nyxolz also got banned (main and alt), as well as one of my alts, by Phxyzn:
 
 <img width="296" height="640" alt="image" src="https://github.com/user-attachments/assets/d1ef43f4-a62e-4254-9641-340c77d9d8a7" />
 
