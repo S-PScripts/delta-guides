@@ -286,7 +286,7 @@ And here's some comments from a mod:
 <br>
 <br>
 
-14/11/2026: Carlitos (senior mod) has been removed. Only coolaid and warxr remain. What the fuck is mlemix/concre.te doing?
+14/11/2026: Carlitos (senior mod) has been removed. Only coolaid and warxr remain (they became the support managers). What the fuck is mlemix/concre.te doing?
 
 
 <img width="376" height="274" alt="image" src="https://github.com/user-attachments/assets/a01761cf-8b4d-4a54-8b40-3c0a053dab4e" />
