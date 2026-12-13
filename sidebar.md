@@ -37,6 +37,7 @@
 * **Troubleshooting & Fixes**
   * [Delta Down](Delta%20down.md)
   * [Delta GUI Not Loading](Delta%20GUI%20not%20loading.md)
+  * [Delta Frozen Fix](Delta%20frozen%20fix.md)
   * [Keep Getting Kicked](Keep%20getting%20kicked.md)
   * [Error Code 317](Error%20Code%20317.md)
   * [Integrity Error](Integrity%20error.md)
