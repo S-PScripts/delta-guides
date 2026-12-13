@@ -298,7 +298,7 @@ Nyxolz also got banned (main and alt), as well as one of my alts, by Phxyzn:
 
 <img width="1024" height="611" alt="image" src="https://github.com/user-attachments/assets/6c838382-c3b4-4d49-b4fc-fcfb9ea7699d" />
 
-2026-12-13: warxr banning my alt (also this dude made a poll of who was better: him or synx. although largely inactive beforehand, he decided to suddenly become super active):
+2026-12-13: warxr banned my alt (also this dude made a poll of who was better: him or synx (he made a deal with him). although largely inactive beforehand, he decided to suddenly become super active. and he won, damn):
 
 <img width="328" height="298" alt="Screenshot 2026-12-13 12 34 18" src="https://github.com/user-attachments/assets/0d2eb0b0-3ada-441e-89db-ab258b63faca" />
 
