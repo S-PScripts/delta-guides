@@ -1,4 +1,7 @@
 # Delta Executor - Hell 
+14/12/2026: mlemix, if you're reading this, just fix your shitty staff team. I'll scrap most of this file if you do
+
+
 I was a Support for the Delta Community Discord server from 1st July 2026 to 14th September 2026. However, I had been helping with Delta since January 2026. I had also helped in the Krnl server before that since mid 2025 (until it got discontinued in late 2025). One of the Krnl managers (whoise) even asked me for help once. I have made this README.md mainly to discuss the administration of the Delta server - specifically, why it isn't good. (ignore the tense problems, saar)
 
 ## 1. Alan
