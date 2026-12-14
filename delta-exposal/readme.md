@@ -385,6 +385,12 @@ Also, mlemix got Luarmor to stop Kawaii executing Luarmor scripts. Check the ser
 
 7. Mlemix has called Potassium "skidded" and "detected" in #support-chat (ironic?).
 
+
+
+
+
+# mlemix i know u read this, pls demote ylem 
+
 ## nyxolz's summarisation
 - delta is dead (chat is drier by the day)
 - ownership is crazy
