@@ -307,6 +307,8 @@ Nyxolz also got banned (main and alt), as well as one of my alts, by Phxyzn:
 
 <img width="315" height="124" alt="Screenshot 2026-12-13 12 34 00" src="https://github.com/user-attachments/assets/72bee773-a65d-482c-bf8c-32f29d130be5" />
 
+tuff sigma warxr has banned me on another alt
+
 ## 6. Delta Detections
 The Delta team has never made any announcements regarding people getting banned for modified clients, especially if lots of people make them at once due to there being a 'banwave'. Was it Delta, was it not? They don't say. This has happened at least twice: May 14th 2026 and Oct 23rd 2026. August 3rd also had an incident, but that one probably wasn't related to Delta.
 
