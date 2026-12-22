@@ -339,6 +339,8 @@ The Delta developers ended up making v743-02, which I used less than 5 times on 
 
 2. The developers haven't properly talked about Volt (https://voltbz.net) publicly; they let the Supports recommend it to people, but don't give any more information (they are in the Volt server too). They also send some of its docs to testers (http://docs.voltbz.net/), as Delta doesn't have its own.
 
+> To be honest, they barely talk at all.
+
 3. "Lifetime" keys tend to expire. I did try asking bogie (Platoboost/Delta keysystem owner) about that in July 2026, when I believed he managed keys, but he didn't state why. He only said he didn't manage the keys on _4th November_, despite being pinged/DMed (he said his DMs were off) _several times_ about the keys over the past year by tens of people. I'm guessing he's saying that the resellers should've marketed the keys they were given by the admins (which admins/devs? I have no idea.) as a 1-year key, and also implying that the people who bought them should've thought more carefully, as it was not coming from the developers directly. It's still pretty scummy regardless.
 
 <img width="295" height="640" alt="image" src="https://github.com/user-attachments/assets/7c61605d-a5c2-47b3-99f5-b538c8dfaeb4" />
@@ -349,9 +351,9 @@ Mlemix (on his alt pibbster) also gave this very vague response to one of the pe
 
 <img width="553" height="83" alt="image" src="https://github.com/user-attachments/assets/f8fc1ed6-b712-482e-b144-29895c092b2f" />
 
-4. In September 2026, Lxnny (?), on his alt 00000000, leaked a new design for the Delta website and the new Delta Executor design (which was similar to the one found in Delta's internal files in early 2026, but not identical). #general then got hidden and replaced for unknown reasons. Very strange. The UI was finally updated in December, but not the website.
+4. In September 2026, Lxnny (?), on his alt 00000000, leaked a new design for the Delta website and the new Delta Executor design (which was similar to the one found in Delta's internal files in early 2026, but not identical). #general then got hidden and replaced for unknown reasons. Very strange. The UI was finally updated in December (likely due to Codex, Arceus X and Kawaii having updated their UIs), but not the website.
 
-> Oh, the update was entirely botched with several UI issues. 
+> Oh, the update was entirely botched. Roblox menu didn't fully load for some/layering problems, Failed to Cache Link errors, Delta getting stuck on loading its UI. 
 
 5. concre.te is the developer of Delta (and has the Owner role), but they weren't always. Mlemix was until lxnny (the creator and owner of Delta) replaced him (in #support-chat, he said he was tired of his bullshit). However, Mlemix still has the Manager role and probably helps with the development of Delta regardless (he's given me APKs to test before).
 
@@ -412,9 +414,6 @@ Note: Codex Android was temporarily discontinued in September 2026 but has retur
 6. The #suggestions channel is useless. All the channels but #general, #media, #support-forums should get deleted as they are just filled with Akinator spam.
 
 7. Mlemix has called Potassium "skidded" and "detected" in #support-chat (ironic?).
-
-
-
 
 
 # mlemix i know u read this, pls demote ylem 
