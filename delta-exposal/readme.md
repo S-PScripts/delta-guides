@@ -369,6 +369,8 @@ PS: If you get banned, Delta adds red text B-DBG to the ban screen. Next to it w
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b3d2465d-64b6-4850-8bf9-8df0c6eb2faf" />
 
+10. Delta dropped VNG support ages ago but still keep a VNG download on their website. The current Codex developer kept support for it. Delta also only offers arm64-v8a, but Codex has x86_64 too.
+
 # 8. kawaii stuff
 [Kawaii](https://lua.paramore.su/) is a paid Android executor that is superior to Delta in most ways. 
 
