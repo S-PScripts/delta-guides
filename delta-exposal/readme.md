@@ -124,7 +124,7 @@ also you can get support without meeting any criteria (no msg requirement):
 
 ai slop solution:
 
-<img width="438" height="389" alt="image" src="https://github.com/user-attachments/assets/4e5ec613-5a18-45be-bbeb-43069d7be7a0" />
+<img width="438" height="389" alt="image" src="https://github.com/user-attachments/assets/9861329f-f1cf-46a9-8be8-58122dae0a1e" />
 
 <img width="1253" height="348" alt="image" src="https://github.com/user-attachments/assets/1526583f-3eec-41c2-a3e4-edcdaf19bbc6" />
 
