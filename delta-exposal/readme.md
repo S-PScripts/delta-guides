@@ -327,6 +327,8 @@ Here's synx and warxr talking about me:
 
 "narrow-minded", says the phxyzn larper. like I said at the start of this doc, I was demoted for "adult ads those my fav", before this Doc's inception
 
+<img width="240" height="121" alt="image" src="https://github.com/user-attachments/assets/2847936e-4f89-495a-96ff-664bd3d58125" />
+
 ## 6. Delta Detections
 The Delta team has never made any announcements regarding people getting banned for modified clients, especially if lots of people make them at once due to there being a 'banwave'. Was it Delta, was it not? They don't say. This has happened at least twice: May 14th 2026 and Oct 23rd 2026. August 3rd also had an incident, but that one probably wasn't related to Delta.
 
