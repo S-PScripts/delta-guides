@@ -117,8 +117,16 @@ Here's some more proof the Staff Team is dying, user is still support despite be
 <img width="281" height="123" alt="image" src="https://github.com/user-attachments/assets/abc67091-e07a-488f-8318-010341f3628c" />
 <br>
 
+also you can get support without meeting any criteria (no msg requirement):
+
 <img width="281" height="141" alt="image" src="https://github.com/user-attachments/assets/ff3e5466-acd7-432c-839b-16557ca8452a" />
 <br>
+
+ai slop solution:
+
+<img width="438" height="389" alt="image" src="https://github.com/user-attachments/assets/4e5ec613-5a18-45be-bbeb-43069d7be7a0" />
+
+<img width="1253" height="348" alt="image" src="https://github.com/user-attachments/assets/1526583f-3eec-41c2-a3e4-edcdaf19bbc6" />
 
 ## 4. Support Dictatorship, Bias and Impossible Promotions
 I find it funny that it is called the Delta "Community" server when it is more like the Delta "Support" server. Apparently, it is better for us to only help and do nothing else. Otherwise, we get warnings for rule 1 (being even a tiny bit disrespectful/impolite when most of the people talking are idiots).
