@@ -315,7 +315,13 @@ Nyxolz also got banned (main and alt), as well as one of my alts, by Phxyzn:
 
 <img width="315" height="124" alt="Screenshot 2026-12-13 12 34 00" src="https://github.com/user-attachments/assets/72bee773-a65d-482c-bf8c-32f29d130be5" />
 
-tuff sigma warxr has banned me on another alt
+Here's synx and warxr talking about me:
+
+<img width="384" height="276" alt="image" src="https://github.com/user-attachments/assets/daca4ce5-fc87-4fd9-aec7-655a4bca4e64" />
+
+<img width="384" height="248" alt="image" src="https://github.com/user-attachments/assets/498af1f3-c30c-4340-a213-d2111aaca946" />
+
+"narrow-minded", says the phxyzn larper. like I said at the start of this doc, I was demoted for "adult ads those my fav", before this Doc's inception
 
 ## 6. Delta Detections
 The Delta team has never made any announcements regarding people getting banned for modified clients, especially if lots of people make them at once due to there being a 'banwave'. Was it Delta, was it not? They don't say. This has happened at least twice: May 14th 2026 and Oct 23rd 2026. August 3rd also had an incident, but that one probably wasn't related to Delta.
@@ -343,7 +349,9 @@ Mlemix (on his alt pibbster) also gave this very vague response to one of the pe
 
 <img width="553" height="83" alt="image" src="https://github.com/user-attachments/assets/f8fc1ed6-b712-482e-b144-29895c092b2f" />
 
-4. In September 2026, Lxnny (?), on his alt 00000000, leaked a new design for the Delta website and the new Delta Executor design (which was similar to the one found in Delta's internal files, but not identical). #general then got hidden and replaced for unknown reasons. Very strange. The UI was finally updated in December, but not the website.
+4. In September 2026, Lxnny (?), on his alt 00000000, leaked a new design for the Delta website and the new Delta Executor design (which was similar to the one found in Delta's internal files in early 2026, but not identical). #general then got hidden and replaced for unknown reasons. Very strange. The UI was finally updated in December, but not the website.
+
+> Oh, the update was entirely botched with several UI issues. 
 
 5. concre.te is the developer of Delta (and has the Owner role), but they weren't always. Mlemix was until lxnny (the creator and owner of Delta) replaced him (in #support-chat, he said he was tired of his bullshit). However, Mlemix still has the Manager role and probably helps with the development of Delta regardless (he's given me APKs to test before).
 
@@ -380,9 +388,13 @@ kaede purging the channel after the announcement and bogie (delta admin) saying 
 <img width="400" alt="13294" src="https://github.com/user-attachments/assets/2d633537-6946-4228-b406-471c46b550c5" />
 <img width="400" alt="13296" src="https://github.com/user-attachments/assets/85d120d5-e826-487b-8c88-d5e49f275e7c" />
 
-Although #delta-c was temporarily deleted for a week, it was reinstated 15th November.
+Although #delta-c was temporarily deleted for a week, it was reinstated 15th November (then discontinued again in Dec as kaid added a keysystem).
 
 Also, mlemix got Luarmor to stop Kawaii executing Luarmor scripts. Check the Kawaii server for more info.
+
+Delta's "updates" are extremely lacklustre nowadays; its [debUNC](discord.gg/rEVTBKFDSP) score has remained low whilst Kawaii, Arceus X and Codex have surpassed it. The latter two have had some issues in the past (years ago) with scamming/ratting, but Tiahh and Furky don't seem to do shit like that now (just remember that Arceus X was exposed by Lxnny, Delta owner...)
+
+Note: Codex Android was temporarily discontinued in September 2026 but has returned with a new developer in December; it no longer uses Arceus X modules.
 
 ## 8. Other Stuff and Shit
 1. Ylem has never bothered adding an attachment limit, so #media often has a MrBeast scam promotion sent by hacked accounts. Although the mods quickly remove it, it's still a bit concerning.
