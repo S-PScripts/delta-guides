@@ -52,6 +52,10 @@ Ever since ylem created a Support Application channel (shortly after my demotion
 Synx... (mentioned later down this .MD, also how interesting of the Delta moderator here to delete their messages in my DMs...)
 <img width="386" height="85" alt="image" src="https://github.com/user-attachments/assets/6ce011ad-d8da-4461-a6eb-61216b7fc019" />
 
+2026-12-23: (numbers exaggerated it's 4 and 3, but still, it's messy)
+
+<img width="567" height="199" alt="image" src="https://github.com/user-attachments/assets/785c6827-c845-4104-b057-f73310b9b721" />
+
 ## 3. The Support Team - Shrinkage and Stupidity
 Over time, I have also noticed that the Staff Team has been getting smaller, or perhaps fewer people are getting promoted to Support (or getting Trial Support in the first place). Either Delta is dying, not enough selections are happening, or the selections are just shit.
 
@@ -216,7 +220,7 @@ Compare for yourself with one of carlitos' solutions, concre.te almost certainly
 
 If all of my solutions were in #solutions still, I do wonder how much better it could be.
 
-## 5. The Present Internal State - Role Change Mayhem
+## 5. The Present Internal State - Role Change Mess
 Carlitos replaced Alan (which is fine; he is actually passionate), and warxr was given senior mod. As for why him over coolaid, I do not know. He has sent even fewer messages than coolaid (but both aren't that active). However, I did find this interesting comment from coolaid... (track33 has been Support since like March 2026, by the way)
 
 <img width="303" height="59" alt="Screenshot 2026-10-09 23 47 41" src="https://github.com/user-attachments/assets/a4eeff71-91c8-4e25-b983-582ff2a6fd24" />
