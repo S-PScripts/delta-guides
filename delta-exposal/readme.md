@@ -279,13 +279,24 @@ a bit mature...
 (bro was mod for like 2 weeks)
 <br>
 
+<img width="240" height="121" alt="image" src="https://github.com/user-attachments/assets/2847936e-4f89-495a-96ff-664bd3d58125" />
 
-hhhhh synx be using my method without bogie knowing the inspiration aaaa
+25/12/26:
+synx is now using my method without bogie knowing the inspiration
+
+<img width="508" height="66" alt="image" src="https://github.com/user-attachments/assets/2572d3b2-8c3a-4d5e-85a0-b05e586b18eb" />
 
 <img width="343" height="166" alt="image" src="https://github.com/user-attachments/assets/564d414f-4530-406a-a4d4-4205c5ea8ab0" />
 
-<img width="893" height="494" alt="image" src="https://github.com/user-attachments/assets/72a5eac9-be57-4585-9623-5cc0e96c947d" />
-(it said 1000 but he updated the IPA)
+<img width="736" height="367" alt="image" src="https://github.com/user-attachments/assets/3f790e55-206c-4ca0-972d-2a08900ae526" />
+
+taking all credit for it
+
+<img width="392" height="150" alt="image" src="https://github.com/user-attachments/assets/79599b94-a658-400c-acc2-eb82fdcaf69e" />
+
+these guys are in sm relationship btw
+
+<img width="341" height="289" alt="image" src="https://github.com/user-attachments/assets/b341f840-41a9-49b6-a7bd-d83cf77320ce" />
 
 ## Banned and a moderator's comments
 I have been banned twice more from the Delta Community server, apart from my ban in September 2025 (before I even ever become a Support) for unrelated reasons. Both happened recently, and one from mlemix.
@@ -317,21 +328,27 @@ Nyxolz also got banned (main and alt), as well as one of my alts, by Phxyzn:
 
 <img width="1024" height="611" alt="image" src="https://github.com/user-attachments/assets/6c838382-c3b4-4d49-b4fc-fcfb9ea7699d" />
 
-2026-12-13: warxr banned my alt (also this dude made a poll of who was better: him or synx (he made a deal with him). although largely inactive beforehand, he decided to suddenly become super active. and he won, damn):
+2026-12-13: warxr banned my alt (also this dude made a poll of who was better: him or synx (he made a deal with him). although largely inactive beforehand, he decided to suddenly become super active. and he won, damn. ):
 
 <img width="328" height="298" alt="Screenshot 2026-12-13 12 34 18" src="https://github.com/user-attachments/assets/0d2eb0b0-3ada-441e-89db-ab258b63faca" />
 
 <img width="315" height="124" alt="Screenshot 2026-12-13 12 34 00" src="https://github.com/user-attachments/assets/72bee773-a65d-482c-bf8c-32f29d130be5" />
 
-Here's synx and warxr talking about me:
+keep your banter in support chat vro
+
+<img width="325" height="233" alt="image" src="https://github.com/user-attachments/assets/56b814e5-6305-48cc-90fe-819b689751ba" />
+
+<img width="349" height="172" alt="image" src="https://github.com/user-attachments/assets/c625e2c3-1b12-435e-a432-adb2b721e768" />
+
+<img width="351" height="292" alt="image" src="https://github.com/user-attachments/assets/74322d69-c8ee-4774-8c8a-f39bc3fb7300" />
+
+Here's more of synx and warxr talking about me:
 
 <img width="384" height="276" alt="image" src="https://github.com/user-attachments/assets/daca4ce5-fc87-4fd9-aec7-655a4bca4e64" />
 
 <img width="384" height="248" alt="image" src="https://github.com/user-attachments/assets/498af1f3-c30c-4340-a213-d2111aaca946" />
 
-"narrow-minded", says the phxyzn larper. like I said at the start of this doc, I was demoted for "adult ads those my fav", before this Doc's inception
-
-<img width="240" height="121" alt="image" src="https://github.com/user-attachments/assets/2847936e-4f89-495a-96ff-664bd3d58125" />
+"narrow-minded", says the phxyzn larper. like I said at the start of this doc, I was demoted for "adult ads those my fav", before this Doc's inception. also I would allow my solutions to be kept but I was demoted for a stupid reason
 
 ## 6. Delta Detections
 The Delta team has never made any announcements regarding people getting banned for modified clients, especially if lots of people make them at once due to there being a 'banwave'. Was it Delta, was it not? They don't say. This has happened at least twice: May 14th 2026 and Oct 23rd 2026. August 3rd also had an incident, but that one probably wasn't related to Delta.
