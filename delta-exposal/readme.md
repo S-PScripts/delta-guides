@@ -294,7 +294,8 @@ taking all credit for it
 
 <img width="392" height="150" alt="image" src="https://github.com/user-attachments/assets/79599b94-a658-400c-acc2-eb82fdcaf69e" />
 
-these guys are in sm relationship btw
+
+love-hate tseudere ass relationship 
 
 <img width="341" height="289" alt="image" src="https://github.com/user-attachments/assets/b341f840-41a9-49b6-a7bd-d83cf77320ce" />
 
