@@ -1,5 +1,5 @@
 # Delta Executor - Hell 
-## mlemix, just stop pretending your executor is entirely 'undetected'. i still care about your executor, and it has the best executor, but your decisions are fucking retarded
+## mlemix, just stop pretending your executor is entirely 'undetected'. i still care about your executor, and it has been the best executor for a long time, but your decisions are fucking retarded.
 
 I was a Support for the Delta Community Discord server from 1st July 2026 to 14th September 2026. However, I had been helping with Delta since January 2026. I had also helped in the Krnl server before that since mid 2025 (until it got discontinued in late 2025). One of the Krnl managers (whoise) even asked me for help once. I have made this README.md mainly to discuss the administration of the Delta server - specifically, why it isn't good. (ignore the tense problems, saar)
 
