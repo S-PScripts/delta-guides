@@ -414,6 +414,10 @@ PS: If you get banned, Delta adds red text B-DBG to the ban screen. Next to it w
 
 <img width="1267" height="792" alt="image" src="https://github.com/user-attachments/assets/52eb29fa-4101-4ede-8f1e-d7852a6fddac" />
 
+12. bogie controlled by concrete
+
+<img width="232" height="356" alt="image" src="https://github.com/user-attachments/assets/5f695603-4f58-4b9b-8400-ce3e591f21e7" />
+
 # 8. kawaii stuff
 [Kawaii](https://lua.paramore.su/) is a paid Android executor that is superior to Delta in many ways (it is vibe-coded though). 
 
