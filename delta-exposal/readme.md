@@ -19,7 +19,7 @@ Alan also liked having fun removing and re-adding roles from us, and being a neg
 <img width="776" height="62" alt="image" src="https://github.com/user-attachments/assets/da59bbfa-3c29-42de-b8c3-b8ef31654c98" />
 
 
-nyxolz unfortunately decided to keep him on the team, which I was a bit pissed about, but I found out that it was not on her own accord (ylem and phxyzn are superiors to her).
+nyxolz decided to keep him on the team, which I was a bit pissed about, but I found out that it was not on their own accord (ylem and phxyzn are superiors to them).
 
 Here are three screenshots (one Support, one former Support, one Trial Support) that share my opinion. You may be able to guess who they are, but I will not be the one telling you that! <!-- first image is probably bias; solstice supports pedophiles -->
 
@@ -28,6 +28,12 @@ Here are three screenshots (one Support, one former Support, one Trial Support) 
 <img src="https://github.com/S-PScripts/delta-guides/blob/main/delta-exposal/Screenshot_20260916_163201_Discord.jpg?raw=true" width="50%">
 
 One of the other senior mods (Reflex) was also a little suspicious of Alan too, but didn't make it that clear. They quit at the same time as Alan. 
+
+Alan did get the Support role back in December after quitting. Here's some of his messages:
+
+<img width="358" height="331" alt="Screenshot 2026-12-28 125026" src="https://github.com/user-attachments/assets/98c9e647-1af9-4dae-8508-c3d521c6a4ac" />
+
+<img width="560" height="228" alt="Screenshot 2026-12-28 125037" src="https://github.com/user-attachments/assets/151e894f-386e-4922-972a-e8ed61836c5f" />
 
 ## 2. Ylem and Phxyzn
 Phxyzn is the Staff Manager of the server. He is the guy who updated the support application in early 2026 to have ZERO questions about Delta troubleshooting (initially, it wasn't like that). NOTE: Phxyzn made the first support application too, back in November 2025. I assume it was updated due to the server dying and losing intelligent people. Also, in case you think that I'm retarded, Phxyzn said in #support-chat (when I completed the application even though I was banned at the time) that I got nearly everything right on THAT old application. Keep in mind that I wasn't as good at helping at the time; I didn't have 30 guides as I have now.
@@ -148,6 +154,10 @@ Did you know that promotions are stupid? Here's why:
 - I am sure that for most servers, there isn't a limit for promotions
 
 Two of the mods (warxr and coolaid/colaid) did not even have any staff role for months. They just randomly got promoted sometime in July straight to Moderator as there were spots. I personally think that mods who don't care about Delta should not have the role.
+
+also here's this:
+
+<img width="308" height="194" alt="Screenshot 2026-12-28 143303" src="https://github.com/user-attachments/assets/70420048-11be-4461-9be8-070caac2dfc2" />
 
 Don't worry, though, it gets worse. Phxyzn and Ylem clearly have some bias towards women:
 - Koda (a former support) got promoted from trial support to support in 3 days
@@ -426,6 +436,12 @@ kaede purging the channel after the announcement and bogie (delta admin) saying 
 Although #delta-c was temporarily deleted for a week, it was reinstated 15th November (then discontinued again in Dec as kaid added a keysystem).
 
 Also, mlemix got Luarmor to stop Kawaii executing Luarmor scripts. Check the Kawaii server for more info.
+
+mlemix talking about kawaii and codex:
+
+<img width="247" height="319" alt="Screenshot 2026-12-28 114450" src="https://github.com/user-attachments/assets/6d01a6ee-cf5a-45fc-9ebc-7561983e6f72" />
+
+<img width="240" height="346" alt="Screenshot 2026-12-28 114500" src="https://github.com/user-attachments/assets/15e22ef4-89a0-4198-b032-6f83d31d009a" />
 
 Delta's "updates" are extremely lacklustre nowadays; its [debUNC](discord.gg/rEVTBKFDSP) score has remained low whilst Kawaii, Arceus X and Codex have surpassed it. The latter two have had some issues in the past (years ago) with scamming/ratting, but Tiahh and Furky don't seem to do shit like that now (just remember that Arceus X was exposed by Lxnny, Delta owner...)
 
