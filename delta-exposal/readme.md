@@ -21,7 +21,7 @@ Alan also liked having fun removing and re-adding roles from us, and being a neg
 
 nyxolz decided to keep him on the team, which I was a bit pissed about, but I found out that it was not on their own accord (ylem and phxyzn are superiors to them).
 
-Here are three screenshots (one Support, one former Support, one Trial Support) that share my opinion. You may be able to guess who they are, but I will not be the one telling you that! <!-- first image is probably bias; solstice supports pedophiles -->
+Here are three screenshots (one Support, one former Support, one Trial Support) that share my opinion. You may be able to guess who they are, but I will not be the one telling you that! <!-- first image is probably bias; solstice supports pedophiles, also koda thought i was ok -->
 
 <img src="https://github.com/S-PScripts/delta-guides/blob/main/delta-exposal/Screenshot_20260916_163152_Discord.jpg?raw=true" width="50%">
 <img src="https://github.com/S-PScripts/delta-guides/blob/main/delta-exposal/Screenshot_20260916_163135_Discord.jpg?raw=true" width="50%">
@@ -60,6 +60,10 @@ Synx... (mentioned later down this .MD, also how interesting of the Delta modera
 2026-12-23: (numbers exaggerated it's 4 and 3, but still, it's messy)
 
 <img width="567" height="199" alt="image" src="https://github.com/user-attachments/assets/785c6827-c845-4104-b057-f73310b9b721" />
+
+upd:
+
+<img width="361" height="386" alt="image" src="https://github.com/user-attachments/assets/73db6890-7379-46a8-8e91-e2503eafc147" />
 
 ## 3. The Support Team - Shrinkage and Stupidity
 Over time, I have also noticed that the Staff Team has been getting smaller, or perhaps fewer people are getting promoted to Support (or getting Trial Support in the first place). Either Delta is dying, not enough selections are happening, or the selections are just shit.
