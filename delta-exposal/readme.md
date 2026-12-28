@@ -145,6 +145,10 @@ this is plagiarised off my solution:
 
 <img width="696" height="303" alt="image" src="https://github.com/user-attachments/assets/ed2b7818-1e46-4f90-9c96-903abe50eb38" />
 
+this is also
+
+<img width="398" height="253" alt="image" src="https://github.com/user-attachments/assets/1ff94e14-67fd-4c30-9def-660a49fafdfa" />
+
 ## 4. Support Dictatorship, Bias and Impossible Promotions
 I find it funny that it is called the Delta "Community" server when it is more like the Delta "Support" server. Apparently, it is better for us to only help and do nothing else. Otherwise, we get warnings for rule 1 (being even a tiny bit disrespectful/impolite when most of the people talking are idiots).
 
