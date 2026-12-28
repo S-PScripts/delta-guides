@@ -1,6 +1,5 @@
 # Delta Executor - Hell 
-14/12/2026: mlemix, if you're reading this, just fix your shitty staff team. I'll scrap most of this file if you do
-
+## mlemix, just stop pretending your executor is entirely 'undetected'
 
 I was a Support for the Delta Community Discord server from 1st July 2026 to 14th September 2026. However, I had been helping with Delta since January 2026. I had also helped in the Krnl server before that since mid 2025 (until it got discontinued in late 2025). One of the Krnl managers (whoise) even asked me for help once. I have made this README.md mainly to discuss the administration of the Delta server - specifically, why it isn't good. (ignore the tense problems, saar)
 
@@ -401,8 +400,12 @@ PS: If you get banned, Delta adds red text B-DBG to the ban screen. Next to it w
 
 10. Delta dropped VNG support ages ago but still keep a VNG download on their website. The current Codex developer kept support for it. Delta also only offers arm64-v8a, but Codex has x86_64 too.
 
+11. Delta deletes executor folders from its competitors without telling you. This is genuinely insane.
+
+<img width="1267" height="792" alt="image" src="https://github.com/user-attachments/assets/52eb29fa-4101-4ede-8f1e-d7852a6fddac" />
+
 # 8. kawaii stuff
-[Kawaii](https://lua.paramore.su/) is a paid Android executor that is superior to Delta in most ways. 
+[Kawaii](https://lua.paramore.su/) is a paid Android executor that is superior to Delta in many ways (it is vibe-coded though). 
 
 <img width="400" alt="13286" src="https://github.com/user-attachments/assets/625c1bac-6b31-40a0-a8d1-d3814103f3e0" />
 <img width="400" alt="13288" src="https://github.com/user-attachments/assets/db7da25a-8e76-45fd-a8e1-fe16e0c2eae8" />
@@ -442,9 +445,6 @@ Note: Codex Android was temporarily discontinued in September 2026 but has retur
 6. The #suggestions channel is useless. All the channels but #general, #media, #support-forums should get deleted as they are just filled with Akinator spam.
 
 7. Mlemix has called Potassium "skidded" and "detected" in #support-chat (ironic?).
-
-
-# mlemix i know u read this, pls demote ylem 
 
 ## nyxolz's summarisation
 - delta is dead (chat is drier by the day)
