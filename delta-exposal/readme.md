@@ -35,6 +35,8 @@ Alan did get the Support role back in December after quitting. Here's some of hi
 
 <img width="560" height="228" alt="Screenshot 2026-12-28 125037" src="https://github.com/user-attachments/assets/151e894f-386e-4922-972a-e8ed61836c5f" />
 
+OK, I will admit I was kinda rude. Perhaps the demotion was deserved, but the reason was stupid.
+
 ## 2. Ylem and Phxyzn
 Phxyzn is the Staff Manager of the server. He is the guy who updated the support application in early 2026 to have ZERO questions about Delta troubleshooting (initially, it wasn't like that). NOTE: Phxyzn made the first support application too, back in November 2025. I assume it was updated due to the server dying and losing intelligent people. Also, in case you think that I'm retarded, Phxyzn said in #support-chat (when I completed the application even though I was banned at the time) that I got nearly everything right on THAT old application. Keep in mind that I wasn't as good at helping at the time; I didn't have 30 guides as I have now.
 
