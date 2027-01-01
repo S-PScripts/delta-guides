@@ -400,7 +400,7 @@ Mlemix (on his alt pibbster) also gave this very vague response to one of the pe
 
 4. In September 2026, Lxnny (?), on his alt 00000000, leaked a new design for the Delta website and the new Delta Executor design (which was similar to the one found in Delta's internal files in early 2026, but not identical). #general then got hidden and replaced for unknown reasons. Very strange. The UI was finally updated in December (likely due to Codex, Arceus X and Kawaii having updated their UIs), but not the website.
 
-> Oh, the update was entirely botched. Roblox menu didn't fully load for some/layering problems, Failed to Cache Link errors, Delta getting stuck on loading its UI. 
+> Update was rather botched. Roblox menu didn't fully load for some/layering problems, Failed to Cache Link errors, Delta getting stuck on loading its UI. 
 
 5. concre.te is the developer of Delta (and has the Owner role), but they weren't always. Mlemix was until lxnny (the creator and owner of Delta) replaced him (in #support-chat, he said he was tired of his bullshit). However, Mlemix still has the Manager role and probably helps with the development of Delta regardless (he's given me APKs to test before).
 
@@ -457,7 +457,7 @@ mlemix talking about kawaii and codex:
 
 <img width="240" height="346" alt="Screenshot 2026-12-28 114500" src="https://github.com/user-attachments/assets/15e22ef4-89a0-4198-b032-6f83d31d009a" />
 
-Delta's "updates" are extremely lacklustre nowadays; its [debUNC](discord.gg/rEVTBKFDSP) score has remained low whilst Kawaii, Arceus X and Codex have surpassed it. The latter two have had some issues in the past (years ago) with scamming/ratting, but Tiahh and Furky don't seem to do shit like that now (just remember that Arceus X was exposed by Lxnny, Delta owner...)
+Delta's "updates" have been extremely lacklustre nowadays (note: they will get big again); its [debUNC](discord.gg/rEVTBKFDSP) score has remained low whilst Kawaii, Arceus X and Codex have surpassed it. The latter two have had some issues in the past (years ago) with scamming/ratting, but Tiahh and Furky don't seem to do shit like that now (just remember that Arceus X was exposed by Lxnny, Delta owner...)
 
 Note: Codex Android was temporarily discontinued in September 2026 but has returned with a new developer in December; it no longer uses Arceus X modules.
 
